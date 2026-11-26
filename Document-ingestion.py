@@ -137,7 +137,7 @@ def main():
     # Optional: save to a simple JSON for the next pipeline stage
     if documents:
         import json
-        out_path = "/workspace/artifacts/loaded_documents.json"
+        out_path = "loaded_documents.json"        
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(documents, f, indent=2, ensure_ascii=False)
         print(f"\nSaved all documents to: {out_path}")
