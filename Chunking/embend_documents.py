@@ -2,8 +2,8 @@ import json
 from sentence_transformers import SentenceTransformer
 
 def embed_documents(
-    input_path: str = "chunked_documents.json",
-    output_path: str = "embedded_documents.json",
+    input_path: str = "Chunking/chunked_documents.json",
+    output_path: str = "Chunking/embedded_documents.json",
     model_name: str = "all-MiniLM-L6-v2"   # change to "BAAI/bge-small-en-v1.5" for better quality
 ):
     print(f"Loading model: {model_name}")
